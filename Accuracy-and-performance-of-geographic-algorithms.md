@@ -4,6 +4,8 @@ We divide the 100K entries of randomly distributed points and the 50K entries wi
 ```
 *e.g.* the data of 3-rd category are points with distance `>10m` and `<100m`.
 
+In all computations we used the `long double` number type.
+
 We have the following #data per category:
 ```
 94 326 3979 40523 5077 614 1934 12386 16316 19078 19159 15886 10833 3634 160 
