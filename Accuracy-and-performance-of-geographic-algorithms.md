@@ -44,24 +44,24 @@ Maximum absolute error for area  (in sqr. meters)
 Performance distance (average over 100 runs)
 
 method|time(nsec)|
----|---|
-vincenty|534.9332752
-thomas|267.5113611
-andoyer|129.3825134
-karney-1|7535.07558
-karney-4|8952.507907
-karney-8|16242.62533
+---|---:|
+vincenty|534
+thomas|267
+andoyer|129
+karney-1|7535
+karney-4|8952
+karney-8|16242
 
 Performance azimuth (average over 100 runs)
 
 method|time(nsec)|
----|---|
-vincenty|566.550981
-thomas|384.8362924
-andoyer|269.5980383
-karney-1|7705.867209
-karney-4|8916.029089
-karney-8|16565.29715
+---|---:|
+vincenty|566
+thomas|384
+andoyer|269
+karney-1|7705
+karney-4|8916
+karney-8|16565
 
 
 
