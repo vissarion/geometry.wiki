@@ -1,1 +1,1 @@
-Welcome to the geometry wiki!
+Welcome, this wiki contains notes on Boost.Geometry experience.
