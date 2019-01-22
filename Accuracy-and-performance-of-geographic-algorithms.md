@@ -60,37 +60,13 @@ Maximum absolute error for area  (in sqr. meters)
 **andoyer**|11316.7576|369.3123038|3747.869114|38686.25095|42857.71696|38601578.79|80237700.34|213288901.2|290553300.4|324060203.5|706745298.3|2152213850|1.10203828e+10|2.879563103e+11|5.514279095e+12|
 **karney-8**|0.007143313032|0.03566848458|0.3792867158|3.890755051|4.269623316|3763.119613|7717.607189|18512.89513|27286.49744|34779.43755|40688.74068|45405.88792|47897.67833|47894.97375|40503.29689|
 
-Performance distance (average over 100 runs)
+Performance (time in nsec; average over 100 runs)
 
-method|time(nsec)|
----|---:|
-vincenty|534
-thomas|267
-andoyer|129
-karney-1|7535
-karney-4|8952
-karney-8|16242
-
-Performance azimuth (average over 100 runs)
-
-method|time(nsec)|
----|---:|
-vincenty|566
-thomas|384
-andoyer|269
-karney-1|7705
-karney-4|8765
-karney-8|16111
-
-Performance area (average over 100 runs)
-
-method|time(nsec)|
----|---:|
-vincenty|1036
-thomas|748
-andoyer|600
-karney-1|7900
-karney-4|8916
-karney-8|16565
-
-
+method|distance|azimuth|area|
+---|---:|---:|---:|
+vincenty|534|566|1036
+thomas|267|384|748
+andoyer|129|269|600
+karney-1|7535|7705|7900
+karney-4|8952|8765|8916
+karney-8|16242|16111|16565
